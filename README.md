@@ -4,15 +4,15 @@
 [![rank](https://make.fun/badge/u-rainaaprilia-donut-duel-recipes-go-head-to-head-634fb6f7/baron347/makefun-donut-duel-recipes-20261210/rank.svg)](https://make.fun/bounty/u-rainaaprilia-donut-duel-recipes-go-head-to-head-634fb6f7/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-rainaaprilia-donut-duel-recipes-go-head-to-head-634fb6f7)
 [![reward](https://make.fun/badge/u-rainaaprilia-donut-duel-recipes-go-head-to-head-634fb6f7/baron347/makefun-donut-duel-recipes-20261210/reward.svg)](https://make.fun/bounty/u-rainaaprilia-donut-duel-recipes-go-head-to-head-634fb6f7?utm_source=github&utm_medium=readme&utm_campaign=u-rainaaprilia-donut-duel-recipes-go-head-to-head-634fb6f7)
 
-A brown-butter vanilla-glazed donut recipe you could bet your reputation on: exact amounts, timed steps with temperatures, a precise glaze, and one oil-temperature tip — written so a beginner can cook from it.
+A chocolate-glazed yeast donut recipe built to win a duel: cocoa dough with exact weights, a timed fry at 180 C, a glossy dark-chocolate glaze, and a tester-donut trick so the oil temperature is right before the batch goes in.
 
-## Run it
+## How to run
 
 ```sh
 python3 main.py
 ```
 
-It writes the recipe to `/output/entry.txt` (or `$MAKEFUN_OUTPUT_DIR/entry.txt`), 837 characters, deterministic on every run.
+The program writes the recipe to `/output/entry.txt` (or `$MAKEFUN_OUTPUT_DIR/entry.txt`) — 890 characters, the same bytes on every run.
 
 ---
 
