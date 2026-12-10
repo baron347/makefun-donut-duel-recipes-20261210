@@ -12,7 +12,7 @@ A chocolate-glazed yeast donut recipe built to win a duel: cocoa dough with exac
 python3 main.py
 ```
 
-The program writes the recipe to `/output/entry.txt` (or `$MAKEFUN_OUTPUT_DIR/entry.txt`) — 890 characters, the same bytes on every run.
+The program writes the recipe to `/output/entry.txt` (or `$MAKEFUN_OUTPUT_DIR/entry.txt`) — 930 characters, the same bytes on every run.
 
 ---
 
